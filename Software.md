@@ -26,3 +26,8 @@ vMix command-line options and examples of their use.
 * **Port:** -p [Port Number] or --port [Port Number] (“vmixTallyBridge.exe -p 8082”)
 * **Bind to Adapter:** -b or –-bind  (“wcTallyBridge.exe –bind”)
 * **Help:** -h or -–help  (“vmixTallyBridge.exe -h”)
+
+### Troubleshooting
+**Lights Not Responding** – This can occur when data is being sent to the wrong network adapter. The easiest way to resolve this is to disable all the network adapters you aren’t using. Alternatively, you can try the “Bind to Adapter” command-line option which will send data to the network card that is connected to the internet. 
+
+Another reason the lights might not respond is due to the network configuration. This software uses multicast to send data to the lights. Most routed networks block multicast data across subnets so you need to ensure that multicast is allowed on the network. A simple test is to connect the entire system to a private access point or router, if everything functions correctly multicast is likely blocked on your network.
