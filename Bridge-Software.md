@@ -19,6 +19,8 @@ Wirecast command-line options and examples of their use.
 
 **vMix**
 
+_NOTE:_ The latest version of firmware has native support for vMix making the bridge software optional.
+
 By default, the software will use a localhost IP of 127.0.0.1 and a Port of 8088. These are the defaults for vMix, however you can change to a remote IP or name allowing you to run this application on a separate machine.
 
 vMix command-line options and examples of their use. 
