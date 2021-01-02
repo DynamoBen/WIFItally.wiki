@@ -1,1 +1,0 @@
-The software is written in Python 3.x. The Wirecast version of this application uses COM to communicate so additional modules will need to be installed. You can either use your preferred package manager and install them manually or install [ActivePython]( https://www.activestate.com/activepython/downloads) which includes all the necessary modules. 
