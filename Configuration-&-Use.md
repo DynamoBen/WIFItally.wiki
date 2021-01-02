@@ -9,6 +9,9 @@ This tutorial explains how to program the Adafruit Huzzah with the Arduino IDE: 
 
 To upload the static files via the Arduino IDE you will need this tool: https://github.com/esp8266/arduino-esp8266fs-plugin
 
+### Upgrading Firmware
+Open a browser and enter the devices name http://WIFITally_xxxxxx (the Xs represent the last 3 digits of the devices MAC address) or the IP address http://192.168.1.2 then click “Upgrade.” Browse to the binary file and click “UPDATE.” If successful a message will appear saying the tally light is rebooting and after ~30 seconds the page will refresh and return to the homepage.
+
 ### Configuration
 1. Power on tally light wait ~30 seconds, both operator LEDs will stop flashing (for more info see “LED Indicators”)
 2. Press and Hold the configuration switch until both operator LEDs are lit.
@@ -39,6 +42,3 @@ The configuration switch has two functions, activating the internal Access Point
 **Activate the Internal AP** - Press and hold the configuration switch until both the red and green operator LEDs turn on, then release. To deactivate the AP just power cycle the tally light. 
 
 **Restore Default Configuration** - Press and hold the configuration switch then power on the tally light. Keep holding the switch until both the red and green operator LEDs turn on, then release. The configuration will be returned to defaults and activate the internal AP.
-
-### Upgrade Firmware
-Open a browser and enter the devices name http://WIFITally_xxxxxx (the Xs represent the last 3 digits of the devices MAC address) or the IP address http://192.168.1.2 then click “Upgrade.” Browse to the binary file and click “UPDATE.” If successful a message will appear saying the tally light is rebooting and after ~30 seconds the page will refresh and return to the homepage.
