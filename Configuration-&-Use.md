@@ -23,6 +23,13 @@ Once connected to the network the tally light can be reconfigured at any time. J
 
 NOTE: When you modify the SSID or Password the device will automatically reset.
 
+### Configuration Switch
+The configuration switch has two functions, activating the internal Access Point (AP) and restoring the default configuration. 
+
+**Activate the Internal AP** - Press and hold the configuration switch until both the red and green operator LEDs turn on, then release. To deactivate the AP just power cycle the tally light. 
+
+**Restore Default Configuration** - Press and hold the configuration switch then power on the tally light. Keep holding the switch until both the red and green operator LEDs turn on, then release. The configuration will be returned to defaults and activate the internal AP.
+
 ### LED Indicators
 **Normal Operation** - The green operator LED means the camera is in Preview and the red operator and tally LEDs mean the camera is Live. 
 
@@ -35,10 +42,3 @@ EXAMPLE: If the device ID is set to 3 the sequence would be 0-0-3, 256 would be 
 **Red & Green Glowing or Off** – When both glow the tally light is connected to the wireless network, if both are off the tally light is disconnected.  
 
 **Red & Green On** – The internal Access Point (AP) is active. 
-
-### Configuration Switch
-The configuration switch has two functions, activating the internal Access Point (AP) and restoring the default configuration. 
-
-**Activate the Internal AP** - Press and hold the configuration switch until both the red and green operator LEDs turn on, then release. To deactivate the AP just power cycle the tally light. 
-
-**Restore Default Configuration** - Press and hold the configuration switch then power on the tally light. Keep holding the switch until both the red and green operator LEDs turn on, then release. The configuration will be returned to defaults and activate the internal AP.
